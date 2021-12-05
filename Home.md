@@ -1,5 +1,5 @@
 # O2TI 🖤 Magento
-Seja bem-vind@s ao guia de instalação e configuração.
+Seja bem-vind@s a nossa Wiki!
 
 ## Screenshots
 - [Configurações Disponíveis](/wiki/Screenshots#configurações-disponíveis)
