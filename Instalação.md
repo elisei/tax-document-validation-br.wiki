@@ -63,6 +63,15 @@ Em seu projeto:
 O caminho completo do módulo deverá ser:
 app/code/O2TI/TaxDocumentValidationBr
 
+<details>
+<summary>Veja no vídeo o passo a passo</summary>
+<p>
+
+https://user-images.githubusercontent.com/1786389/144749573-6264bb6b-6c63-49d1-8ff8-0da536818934.mp4
+
+</p>
+</details>
+
 
 ## Compatibilidades
 
