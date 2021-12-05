@@ -35,7 +35,7 @@ bin/magento setup:static:deploy
 ## Instalação Manual (upload de arquivos)
 Faça o download do módulo
 <details>
-<summary>### Download para versões Magento 2.4.x</summary>
+<summary>Download para versões Magento 2.4.x</summary>
 <p>
 
 [Clicando aqui](https://github.com/elisei/tax-document-validation-br/archive/refs/heads/Magento@2.4.zip)
@@ -43,7 +43,7 @@ Faça o download do módulo
 </p>
 </details>
 <details>
-<summary>### Download para versões Magento 2.3.x</summary>
+<summary>Download para versões Magento 2.3.x</summary>
 <p>
 
 [Clicando aqui](https://github.com/elisei/tax-document-validation-br/archive/refs/heads/Magento@2.3.zip)
