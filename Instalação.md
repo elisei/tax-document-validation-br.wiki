@@ -1,4 +1,3 @@
-# Instalação
 > :warning: **Atenção**: esse módulo tem versões específicas para Magento 2.3.x e 2.4.x
 Antes de prosseguir com sua instalação recomendamos a verificação da [compatibilidade](Compatibilidades) de sua versão.
 
