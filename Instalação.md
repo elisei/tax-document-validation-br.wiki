@@ -53,12 +53,14 @@ Faça o download do módulo
 </p>
 </details>
 
-- Descompacte os arquivos em uma pasta de nome O2TI
-- Dentro dessa pasta crie a pasta TaxDocumentValidationBr
-Será dentro dessa pasta que ficará o conteúdo do módulo.
+Em seu projeto:
+- Acesse a pasta app
+- Dentro dessa pasta crie ou acesso, caso já tenha, a pasta code
+- Dentro da pasta crie ou acesse a pasta O2TI
+- Dentro da pasta O2TI crie a pasta TaxDocumentValidationBr
+- Descompacte o conteúdo do zip recebido dentro dessa pasta
 
-Após isso em seu servidor acesse a root do projeto, e então a pasta app, dentro da pasta crie ou acesse a pasta code, para então enviar a pasta O2TI. 
-O caminho completo do módulo na sua loja ficará:
+O caminho completo do módulo deverá ser:
 app/code/O2TI/TaxDocumentValidationBr
 
 
