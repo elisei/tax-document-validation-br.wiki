@@ -10,7 +10,7 @@ Após logar-se em seu painel administrativo acesse "Lojas > Configurações"
 ## Escolha em qual campo deseja validar
 Por padrão o módulo irá oferecer suporte a 2 campos nativos da Magento, o VatId que é um campo presente no checkout e o Taxvat que é um campo presente somente no formulário de criação de conta das páginas de clientes (customer/account).
 
-## Em qual campo é recomendado implementar a validação?
+### Em qual campo é recomendado implementar a validação?
 Nossa recomendação é para uso do campo VatId, esse campo está presente em todas as etapas do checkout além disso por ser um campo atrelado a entidades de endereço seu cliente pode utilizar um login social para efetuar o cadastro.
 
 ## Configurando o VatId
