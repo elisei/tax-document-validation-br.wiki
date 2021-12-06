@@ -32,4 +32,5 @@ Nossa recomendação é para uso do campo VatId, esse campo está presente em to
 - Verificar se é um CNPJ válido
   - Defina como sim para validar uma entrada do tipo CPF
 > :warning: **Atenção**: Ao definir a validação de CPF e também a de CNPJ como sim ambos os valores serão permitidos no seu cadastro.
+
 ![Configuração _ (1)](https://user-images.githubusercontent.com/1786389/144840356-28e493d7-2af8-4ed5-bbc1-8c0051fcba42.png)
