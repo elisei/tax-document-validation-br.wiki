@@ -22,5 +22,3 @@ Seja bem-vind@s a nossa Wiki!
 ## Como obter suporte
 - [Qual o suporte oferecido](wiki/Como-obter-suporte#qual-o-suporte-oferecido)
 - [Como obter suporte](wiki/Como-obter-suporte#como-obter-suporte)
-
-## Informações para desenvolvedores
