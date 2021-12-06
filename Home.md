@@ -20,5 +20,7 @@ Seja bem-vind@s a nossa Wiki!
 - [Configurando o Taxvat](wiki/Configurações#configurando-o-taxvat)
 
 ## Como obter suporte
+- [Qual o suporte oferecido](wiki/Como-obter-suporte#qual-o-suporte-oferecido)
+- [Como obter suporte](wiki/Como-obter-suporte#como-obter-suporte)
 
 ## Informações para desenvolvedores
