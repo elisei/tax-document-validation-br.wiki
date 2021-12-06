@@ -1,4 +1,4 @@
-O suporte ao módulo é feito via abertura de [Issues](issues).
+O suporte ao módulo é feito via abertura de [Issues](../issues).
 
 ## Qual o suporte oferecido
 
@@ -11,4 +11,4 @@ Nós entendemos que o suporte é sempre para uma aplicação nativa, caso o issu
 
 ## Como obter suporte
 
-Basta abrir um issue por [aqui](issues).
+Basta abrir um issue por [aqui](../issues).
