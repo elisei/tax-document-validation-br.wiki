@@ -72,6 +72,16 @@ https://user-images.githubusercontent.com/1786389/144749573-6264bb6b-6c63-49d1-8
 </details>
 
 
+Após a instalação registre o módulo e faça a compilação 
+``` sh
+bin/magento setup:upgrade
+bin/magento setup:di:compile
+```
+E se seu site estiver em produção faça o deploy de conteúdo
+``` sh
+bin/magento setup:static:deploy
+```
+
 ## Compatibilidades
 
 ### Magento 2.4.x - Tag's  100.1.*
