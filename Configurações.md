@@ -26,7 +26,7 @@ Nossa recomendação é para uso do campo VatId, esse campo está presente em to
 
 ## Configurando o Taxvat
 - Coletar o CPF/CNPJ no formulário de endereço
-  - Defina como sim para fazer uso do campo
+  - Defina como obrigatório ou opcional para fazer uso do campo
 - Verificar se é um CPF válido
   - Defina como sim para validar uma entrada do tipo CPF
 - Verificar se é um CNPJ válido
